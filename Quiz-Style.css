@@ -1,0 +1,170 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+}
+
+.container {
+  max-width: 750px;
+  margin: 30px auto;
+  background: #202c3c;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px #0006;
+}
+
+h1 {
+  text-align: center;
+  color: #ffc107;
+}
+
+.subtitle {
+  text-align: center;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  margin: 25px 0 10px;
+  font-size: 14px;
+}
+
+.progress {
+  height: 9px;
+  background: #455365;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: #ffc107;
+  transition: width .3s;
+}
+
+.question {
+  font-size: 21px;
+  margin: 30px 0 20px;
+  line-height: 1.5;
+}
+
+.option {
+  display: block;
+  padding: 15px;
+  margin: 12px 0;
+  border: 2px solid #526174;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.option:hover {
+  border-color: #ffc107;
+  background: #344357;
+}
+
+.option.selected {
+  background: #665016;
+  border-color: #ffc107;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+button {
+  padding: 13px 22px;
+  border: none;
+  border-radius: 9px;
+  background: #ffc107;
+  color: #111;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffda55;
+}
+
+button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.submit-btn {
+  background: #20c879;
+}
+
+.submit-btn:hover {
+  background: #39e394;
+}
+
+#result {
+  display: none;
+  text-align: center;
+}
+
+.score {
+  font-size: 55px;
+  color: #ffc107;
+  margin: 20px;
+  font-weight: bold;
+}
+
+.review {
+  text-align: left;
+  margin-top: 30px;
+}
+
+.review-item {
+  background: #2d3b4e;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 12px 0;
+  line-height: 1.7;
+}
+
+.feedback-correct {
+  color: #54e5a0;
+}
+
+.feedback-wrong {
+  color: #ff8490;
+}
+
+.restart-btn {
+  margin-top: 20px;
+}
+
+@media(max-width: 500px) {
+  body {
+    padding: 10px;
+  }
+
+  .container {
+    padding: 18px;
+    margin: 10px auto;
+  }
+
+  .question {
+    font-size: 18px;
+  }
+
+  button {
+    padding: 12px;
+  }
+}
