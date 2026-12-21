@@ -92,7 +92,7 @@ This project is open-source and available under the MIT License.
 
 Sarimul Islam
 
-GitHub: Sarimul Islam
+GitHub: Sarimul-Islam
 
 ⭐ If you like this project, consider giving it a star on GitHub!
 
